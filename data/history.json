@@ -600865,5 +600865,94 @@
         }
       }
     ]
+  },
+  {
+    "runAt": "2026-12-23T08:52:42.786Z",
+    "durationMs": 32860,
+    "scanned": 150,
+    "matches": 1,
+    "alerts": 0,
+    "errors": [],
+    "byProduct": [
+      {
+        "productId": "roland-system-8",
+        "productName": "Roland System-8",
+        "thresholdUsd": 1400,
+        "scanned": 50,
+        "matches": [
+          {
+            "productId": "roland-system-8",
+            "productName": "Roland System-8",
+            "maxPriceUsd": 1400,
+            "listing": {
+              "source": "reverb",
+              "sourceId": "106079042",
+              "title": "Roland SYSTEM-8 49-Key Plug-Out Synthesizer 2016 - Present - Black",
+              "url": "https://reverb.com/item/106079042-roland-system-8-49-key-plug-out-synthesizer-2016-present-black",
+              "price": {
+                "amount": 1200,
+                "currency": "USD"
+              },
+              "shipping": {
+                "amount": 0,
+                "currency": "USD",
+                "known": false
+              },
+              "imageUrl": "https://rvb-img.reverb.com/i/s--kufmyPaj--/quality=medium-low,height=800,width=800,fit=contain/51af66bd-512c-48d4-83a2-4e43fff8e7cc.jpeg",
+              "condition": "[object Object]",
+              "listedAt": "2026-12-22T09:37:22-06:00"
+            },
+            "effectivePriceUsd": 1200,
+            "shippingNote": "Shipping unknown (verify on listing)"
+          }
+        ],
+        "marketStats": {
+          "count": 1,
+          "minPrice": 1200,
+          "maxPrice": 1200,
+          "avgPrice": 1200,
+          "medianPrice": 1200,
+          "samples": [
+            {
+              "title": "Roland SYSTEM-8 49-Key Plug-Out Synthesizer 2016 - Present - Black",
+              "price": 1200,
+              "url": "https://reverb.com/item/106079042-roland-system-8-49-key-plug-out-synthesizer-2016-present-black",
+              "source": "reverb",
+              "listedAt": "2026-12-22T09:37:22-06:00"
+            }
+          ]
+        }
+      },
+      {
+        "productId": "roland-system-1",
+        "productName": "Roland System-1",
+        "thresholdUsd": 250,
+        "scanned": 50,
+        "matches": [],
+        "marketStats": {
+          "count": 0,
+          "minPrice": null,
+          "maxPrice": null,
+          "avgPrice": null,
+          "medianPrice": null,
+          "samples": []
+        }
+      },
+      {
+        "productId": "roland-system-1m",
+        "productName": "Roland System 1m",
+        "thresholdUsd": 350,
+        "scanned": 50,
+        "matches": [],
+        "marketStats": {
+          "count": 0,
+          "minPrice": null,
+          "maxPrice": null,
+          "avgPrice": null,
+          "medianPrice": null,
+          "samples": []
+        }
+      }
+    ]
   }
 ]
