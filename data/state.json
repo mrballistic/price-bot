@@ -1,10 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T21:40:50.342Z",
+  "updatedAt": "2026-12-26T01:51:55.576Z",
   "seen": {
     "ebay": {
       "roland-s-1": {},
-      "elektron-analog-heat-plus-fx": {}
+      "elektron-analog-heat-plus-fx": {},
+      "roland-system-8": {
+        "v1|168948665540|0": {
+          "firstSeenAt": "2026-12-26T01:51:55.576Z",
+          "lastSeenAt": "2026-12-26T01:51:55.576Z",
+          "lastEffectivePrice": 1280,
+          "url": "https://www.ebay.com/itm/168948665540?_skw=roland+system-8&hash=item2756200cc4:g:OtUAAeSwMSNrLvpy",
+          "title": "ROLAND SYSTEM-8 PLUG OUT SYNTHESIZER.  EXCELLENT CONDITION",
+          "missedRuns": 0
+        }
+      }
     },
     "reverb": {
       "elektron-analog-heat-plus-fx": {},
