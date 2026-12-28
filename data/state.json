@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T01:16:32.080Z",
+  "updatedAt": "2026-12-28T08:22:34.338Z",
   "seen": {
     "ebay": {
       "roland-s-1": {},
@@ -12,7 +12,8 @@
           "lastEffectivePrice": 1280,
           "url": "https://www.ebay.com/itm/168948665540?_skw=roland+system-8&hash=item2756200cc4:g:OtUAAeSwMSNrLvpy",
           "title": "ROLAND SYSTEM-8 PLUG OUT SYNTHESIZER.  EXCELLENT CONDITION",
-          "missedRuns": 2
+          "missedRuns": 3,
+          "soldAt": "2026-12-28T08:22:34.338Z"
         }
       }
     },
